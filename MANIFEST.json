@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "frd",
+ "files": {
+  "FRD_ROWS.json": "1f8ca2b311ed15976dd11b925c2ed89f44df48e90cfcc0cc21cb62e8c60d8d45",
+  "FRD_RUN_REPORT.json": "8f3fd967cb8b4a510054354d46d16f1b57ae619f71b02efd3df516efe5dbf243",
+  "FRD_TAMPER_RESULTS.json": "928540bc89a8aeb7290d379c1744fd5d420a11e11bbae973d547c65b9cfe2e68",
+  "FRD_VERIFICATION_RESULTS.json": "4ec9469d95fe2dadeef3c20606814dc48f4ff2b261cbabd4aa0380b951f5a447",
+  "bundle/FRD_ROWS.json": "1f8ca2b311ed15976dd11b925c2ed89f44df48e90cfcc0cc21cb62e8c60d8d45",
+  "bundle/FRD_RUN_REPORT.json": "8f3fd967cb8b4a510054354d46d16f1b57ae619f71b02efd3df516efe5dbf243",
+  "bundle/verify_frd_offline.py": "9708b3eb4ebc3922cacd18613eb82a3067da451104ce814ec42148dbda9e492f",
+  "bundle/SEALS.json": "a209d594ec3ed967db47f5fa846b3fb824a2f284aecc2a17d709bf007dc5f68c",
+  "bundle/MANIFEST.json": "9a28de269086b4fe6c973bd532d2994c508658ec81ad36ac227094d6a251ab7b",
+  "bundle/TAMPER_RESULTS.json": "928540bc89a8aeb7290d379c1744fd5d420a11e11bbae973d547c65b9cfe2e68",
+  "bundle/MERKLE_ROOT.txt": "798bb3e6d5db1a590e9531bcc229d71a479458db5eaa32e1bf26a5a6b0533103",
+  "bundle/REPORT.md": "c3c3d367b70dc255c90d7b5b0fdfd7711ec12211bf73093df00036e618360ccb",
+  "bundle/sources/csp2-protocol-replication-2026-11-30.json": "abb7086b00d108ffec459587be39a9961a209f7166f94456937347a12f2d1d3c",
+  "bundle/sources/rsi-kit-3-2026-11-30.json": "ea62b1f8fd4cceb5028ef4ea07f3e003e603edfdb66c52d08ad320d878460cb9",
+  "bundle/sources/pps-poisoned-pilot-2026-11-30.json": "e81b9070a293cfeedf9dcbe80a5699cff50b6e0df46b930e6992dbcacaf0d106",
+  "bundle/sources/csp3-sesoi-boundary-2026-11-30.json": "3ac9ebc405bd4c22a7a833f0c24e5baf60266efd105f1bf4520812c63287b8f6",
+  "bundle/sources/csp-confirm-to-decide-contrast-2026-11-30.json": "33f95fb34117001c4fd3080ebe34588ed355909e3f77cb89a7dc3027c37a2ee9",
+  "bundle/sources/xlt-cross-lineage-transfer-2026-11-30.json": "3fcd60138442e5473fe91a4d5386b08d54688dec3d829ff02857a00ec2c627c5"
+ },
+ "count": 18
+}
